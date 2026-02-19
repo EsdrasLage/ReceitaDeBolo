@@ -1,0 +1,58 @@
+/*estilização do body*/
+body{
+    max-width: 800px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0.5rem;
+
+}
+
+/*estilização das Tags h1 e h2*/
+
+h1, h2{
+background-color: #8a2be2;
+padding: 10px;
+text-align: center;
+}
+
+/*espaçamento da tag h1 para a foto*/
+
+h1{
+    margin: 0px;
+}
+
+/*estilização das listas*/
+
+ol,ul{
+    line-height: 40px;
+}
+
+/*estilização do vídeo*/
+.videoyoutube{
+    text-align: center;
+}
+
+/*Estilização do botão*/
+
+.btn{
+    background-color:#8a2be2;
+    padding: 20px;
+    text-align: center;
+    color: #ffffff;
+    display: inline-block;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 10px;  
+}
+
+.btn:hover{
+    background-color: #00e800;
+
+}
+
+/*Estilização do footer*/
+footer{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 12px;
+}
